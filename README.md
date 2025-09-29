@@ -23,15 +23,17 @@
 
 ## 🚀 快速开始
 
+
+修改自：https://github.com/libaxuan/cursor2api
 ### 部署到 Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/libaxuan/cursor2api)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Jasonliu-0/cursorweb2api)
 
 ### 手动部署
 
 1. **克隆仓库**
 ```bash
-git clone https://github.com/libaxuan/cursor2api.git
+git clone https://github.com/Jasonliu-0/cursorweb2api.git
 cd cursor2api
 ```
 
