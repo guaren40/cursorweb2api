@@ -1,4 +1,4 @@
-# Cursor2API - Advanced AI Models API
+# cursorweb2api - Advanced AI Models API
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-3.0-blue.svg" alt="Version">
@@ -34,7 +34,7 @@
 1. **克隆仓库**
 ```bash
 git clone https://github.com/Jasonliu-0/cursorweb2api.git
-cd cursor2api
+cd cursorweb2api
 ```
 
 2. **安装 Vercel CLI**
