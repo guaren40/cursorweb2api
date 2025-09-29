@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-3.0-blue.svg" alt="Version">
-  <img src="https://img.shields.io/badge/models-23-green.svg" alt="Models">
+  <img src="https://img.shields.io/badge/models-25-green.svg" alt="Models">
   <img src="https://img.shields.io/badge/license-MIT-orange.svg" alt="License">
   <img src="https://img.shields.io/badge/status-production-success.svg" alt="Status">
 </p>
