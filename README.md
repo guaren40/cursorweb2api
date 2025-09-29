@@ -9,12 +9,12 @@
 
 <p align="center">
   <b>🚀 一个部署在 Vercel 上的高级 AI 模型 API 服务</b><br>
-  支持 23 个最新的 AI 模型，完全兼容 OpenAI API 格式
+  支持 25 个最新的 AI 模型，完全兼容 OpenAI API 格式
 </p>
 
 ## ✨ 特性
 
-- 🤖 **支持 23 个最新 AI 模型** - GPT-5、Claude 4、Gemini 2.5、DeepSeek、Grok 等
+- 🤖 **支持 25 个最新 AI 模型** - GPT-5、Claude 4、Gemini 2.5、DeepSeek、Grok 等
 - 🔄 **完全兼容 OpenAI API** - 无缝对接现有应用
 - 🌊 **流式/非流式响应** - 支持实时流式输出
 - 🔒 **安全认证** - 基于环境变量的 API 密钥管理
@@ -55,7 +55,7 @@ API_KEY=your-secure-api-key-here
 ## 📦 支持的模型
 
 <details>
-<summary>查看全部 23 个模型</summary>
+<summary>查看全部 25 个模型</summary>
 
 ### GPT 系列
 - `gpt-5` - 最先进的GPT模型
